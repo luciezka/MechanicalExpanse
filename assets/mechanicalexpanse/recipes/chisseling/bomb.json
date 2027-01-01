@@ -1,0 +1,18 @@
+{
+  "code": "bomb",
+  "materials": ["game:rock-*"],
+  "pattern": [
+    "########",
+    "########",
+    "##....##",
+    "##....##",
+    "##....##",
+    "##....##",
+    "########",
+    "########"
+  ],
+  "depth": 16,
+  "ingredient": { "code": "game:blastingpowder", "quantity": 1 },
+  "output": { "code": "game:oreblastingbomb", "quantity": 1 },
+  "placeOutput": true
+}
