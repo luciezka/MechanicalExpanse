@@ -11,8 +11,7 @@ namespace MechanicalExpanse.RecipeLoader;
 
 public class RecipeLoader : ModSystem
 {
-
-    private ReciperRegister _reciperRegister= new ReciperRegister();
+    
     
     public override double ExecuteOrder() => 1;
     public override bool ShouldLoad(EnumAppSide forSide) => forSide == EnumAppSide.Server;

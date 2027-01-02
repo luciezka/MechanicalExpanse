@@ -18,7 +18,10 @@ public class ReciperRegister : ModSystem
         base.StartPre(api);
     }
 
-
+    public override void Start(ICoreAPI api)
+    {
+      //  ChisselRecipes = api.RegisterRecipeRegistry<RecipeRegistryGeneric<ChisselingRecipe>>("chisselrecipe").Recipes;
+    }
    
     
     public void RegisterChisselingRecipe(ChisselingRecipe recipe)
